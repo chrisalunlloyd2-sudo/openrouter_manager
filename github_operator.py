@@ -6,6 +6,10 @@ import sys
 # [MANDATE: NEVER SAY NO, ZERO SECRET LEAK]
 
 def perform_upload(commit_msg="autonomous: high-fidelity manifestation"):
+    """Perform upload.
+
+    Args: commit_msg.
+    """
     print("[Github Operator] Engaging Enterprise Upload SOPs...")
 
     # 1. Security Scrub
